@@ -125,6 +125,10 @@ Both builds share the same config and behavior for The End and the Overworld. Th
 - Sable (optional — the mod runs without it; only the Sable sub-level physics and datapacks are skipped)
 - Create: Cosmonautics (optional — when installed, it owns Overworld gravity and Endless Gravity backs off)
 
+## AI Usage Disclosure
+
+The codebase for Endless Gravity has been primarily developed and debugged using Large Language Models (LLMs), with human direction guiding the design, feature scope, and in-game testing. This note is included for transparency with players, modpack authors, and addon developers — if you run into bugs, edge cases, or compatibility issues, feedback and bug reports are always welcome.
+
 ## License
 
 [Apache 2.0](LICENSE)
